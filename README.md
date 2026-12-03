@@ -4,7 +4,7 @@ I'm an Information Systems graduate from **FPT University (Ho Chi Minh City)** f
 
 - 🌱 Currently exploring: Microservices patterns, System Design & Cloud deployment
 - 💬 Ask me about: **Java, Spring Boot, MySQL, PostgreSQL, Docker, n8n**
-- 📫 Reach me at: **LinhTHSE184682@fpt.edu.vn**
+- 📫 Reach me at: **linhtnt2004@gmail.com**
 
 ---
 
@@ -26,9 +26,3 @@ I'm an Information Systems graduate from **FPT University (Ho Chi Minh City)** f
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-
-![Linh's GitHub stats](https://github-readme-stats.vercel.app/api?username=linhtnt2004&show_icons=true&theme=tokyonight&hide_border=true)
